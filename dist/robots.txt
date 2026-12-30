@@ -1,0 +1,7 @@
+# robots.txt — Senja Cafe by Tya's Kitchen
+# Replace the domain below with the production domain before launch.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://senjacafe.id/sitemap.xml

@@ -1,0 +1,327 @@
+/* =========================================================
+   Senja Cafe — Responsif: tablet & layar menengah
+   ========================================================= */
+
+@media (max-width: 1120px) {
+  .hero__title {
+    font-size: clamp(3.2rem, 6.1vw, 5.8rem);
+  }
+
+  .hero__proof-note {
+    display: none;
+  }
+
+  .hero__proof-rule {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .space__grid {
+    grid-template-areas:
+      'interior interior'
+      'pour note'
+      'sunset sunset';
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: 360px 280px 280px;
+  }
+
+  .space__cell--sunset img {
+    object-position: center 58%;
+  }
+
+  .space__note {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 980px) {
+  .story__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 52px;
+  }
+
+  .story__media {
+    width: min(100%, 560px);
+    margin-inline: auto;
+  }
+
+  .story__copy {
+    max-width: 620px;
+    padding-top: 0;
+  }
+
+  .story__copy > p:not(.story__lead) {
+    max-width: 580px;
+  }
+
+  .menu-section__head,
+  .space__head,
+  .visit__head {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+  }
+
+  .menu-section__aside,
+  .space__intro,
+  .visit__intro {
+    justify-self: start;
+    max-width: 560px;
+    padding-bottom: 0;
+  }
+
+  .opening__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .opening::before {
+    background:
+      linear-gradient(180deg, rgba(16, 9, 12, 0.93) 0%, rgba(18, 10, 12, 0.82) 48%, rgba(16, 9, 11, 0.92) 100%),
+      linear-gradient(90deg, rgba(16, 9, 12, 0.6), rgba(16, 9, 12, 0.2));
+  }
+
+  .opening__copy {
+    max-width: 660px;
+  }
+
+  .waitlist-wrap {
+    justify-self: start;
+    max-width: 480px;
+  }
+
+  .visit__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .visit__map {
+    min-height: 380px;
+  }
+
+  .footer__top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .footer__tagline {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav__inner {
+    grid-template-columns: 1fr auto;
+  }
+
+  .nav__links {
+    display: none;
+  }
+
+  .nav__toggle {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 124px 0 92px;
+  }
+
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .hero__copy {
+    max-width: 660px;
+  }
+
+  .hero__title {
+    font-size: clamp(3.4rem, 10.2vw, 5.2rem);
+  }
+
+  .hero__lead {
+    max-width: 540px;
+  }
+
+  .hero__proof-note,
+  .hero__proof-rule {
+    display: block;
+  }
+
+  .hero__stage {
+    justify-content: center;
+    height: 600px;
+  }
+
+  .hero__arch-wrap {
+    width: min(72%, 390px);
+    margin-right: 0;
+  }
+
+  .hero__sun {
+    top: -10%;
+    right: calc(50% - 330px);
+    width: min(90vw, 560px);
+  }
+
+  .hero__seal {
+    left: -60px;
+  }
+
+  .hero__ticket {
+    left: -76px;
+  }
+
+  .hero__chip {
+    right: -44px;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .menu-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    max-width: 500px;
+    margin-inline: auto;
+  }
+
+  .menu-card__media {
+    aspect-ratio: 1 / 0.82;
+  }
+
+  .menu-card__row h3 {
+    font-size: 2.3rem;
+  }
+
+  .menu-card__price {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 820px) {
+  .footer__cols {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 760px) {
+  .modal {
+    padding: 10px;
+    align-items: center;
+  }
+
+  .modal__dialog {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    max-height: 92svh;
+    overflow-y: auto;
+    border-radius: 24px;
+  }
+
+  .modal__aside {
+    flex-shrink: 0;
+    padding: 22px 22px 18px;
+  }
+
+  .modal__aside .section-label {
+    margin-bottom: 14px;
+  }
+
+  .modal__title {
+    margin-bottom: 6px;
+    font-size: 2.1rem;
+  }
+
+  .modal__intro,
+  .modal__aside-foot {
+    display: none;
+  }
+
+  .modal__tabs {
+    flex-direction: row;
+    gap: 6px;
+    margin-top: 14px;
+    padding-bottom: 2px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .modal__tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .modal__tab {
+    flex-shrink: 0;
+    gap: 7px;
+    width: auto;
+    padding: 9px 14px;
+    border: 1px solid rgba(248, 239, 228, 0.18);
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .modal__tab:hover {
+    padding-left: 14px;
+  }
+
+  .modal__tab.is-active {
+    border-color: var(--amber);
+    background: var(--amber);
+    color: var(--ink);
+  }
+
+  .modal__tab.is-active .modal__tab-index {
+    color: var(--ink);
+    opacity: 0.6;
+  }
+
+  .modal__tab-star {
+    display: none;
+  }
+
+  .modal__content {
+    position: static;
+    padding: 24px 22px 28px;
+    overflow: visible;
+  }
+
+  /* Tombol tutup menempel pada dialog (bukan konten) agar berada di atas
+     panel samping gelap saat modal baru dibuka. */
+  .modal__close {
+    top: 14px;
+    right: 14px;
+    width: 38px;
+    height: 38px;
+    border-color: rgba(248, 239, 228, 0.16);
+    background: rgba(248, 239, 228, 0.08);
+    color: var(--cream);
+  }
+
+  .modal__close:hover {
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .modal__note {
+    margin-bottom: 18px;
+    font-size: 1.5rem;
+  }
+
+  .modal__item {
+    padding: 14px 0;
+  }
+
+  .modal__item-main strong {
+    font-size: 1.3rem;
+  }
+
+  .modal__price {
+    font-size: 1.35rem;
+  }
+}
